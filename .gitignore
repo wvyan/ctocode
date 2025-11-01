@@ -3,6 +3,8 @@
 *.m~
 *.mex*
 *.mat
+# 但保留函数数据文件 / But keep function data files
+!matlab/functions/data/*.mat
 
 # Simulink自动保存文件 / Simulink autosave files
 *.autosave
