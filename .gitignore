@@ -1,0 +1,66 @@
+# MATLAB临时文件 / MATLAB temporary files
+*.asv
+*.m~
+*.mex*
+*.mat
+
+# Simulink自动保存文件 / Simulink autosave files
+*.autosave
+*.slxc
+slprj/
+
+# MATLAB代码生成文件 / Code generation directories
+codegen/
+
+# MATLAB应用打包文件 / MATLAB packaged apps
+*.mlappinstall
+*.mltbx
+
+# MATLAB项目文件 / MATLAB project files
+*.prj
+
+# 图形输出 / Figure outputs
+docs/figures/*.png
+docs/figures/*.jpg
+docs/figures/*.jpeg
+docs/figures/*.gif
+docs/figures/*.eps
+docs/figures/*.pdf
+docs/figures/*.svg
+docs/figures/*.fig
+docs/figures/*.tif
+docs/figures/*.tiff
+
+# 结果输出 / Result outputs
+docs/results/*.mat
+docs/results/*.csv
+docs/results/*.txt
+docs/results/*.xlsx
+docs/results/*.xls
+
+# 模型输出 / Model outputs
+docs/models/*.mat
+
+# 但保留目录结构 / But keep directory structure
+!docs/figures/.gitkeep
+!docs/results/.gitkeep
+!docs/models/.gitkeep
+
+# 操作系统文件 / OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*~
+
+# IDE配置文件 / IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 日志文件 / Log files
+*.log
