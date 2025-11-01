@@ -10,17 +10,23 @@
 
 这是一个 MATLAB 项目模板，旨在提供清晰的目录结构和开发规范，促进团队协作和代码维护。本项目强调代码注释和文档使用中文，确保团队成员能够更好地理解和维护代码。
 
+**当前实现：**
+- ✅ GB/T 14617 短波传播预测模型（完整实现）
+
+详见 [GB/T 14617 快速开始](GBT14617_QUICKSTART.md) 和 [实施总结](GBT14617_IMPLEMENTATION_SUMMARY.md)。
+
 ### 目录结构
 
 ```
 .
 ├── docs/                    # 文档目录
-│   ├── models/             # 模型文件存储（训练好的模型、参数等）
+│   ├── models/             # 模型文档（标准、算法说明等）
 │   ├── figures/            # 生成的图表和可视化结果
 │   └── results/            # 实验结果数据（CSV、MAT等）
 ├── matlab/                  # MATLAB 源代码
 │   ├── functions/          # 核心功能函数
 │   ├── tests/              # 单元测试和集成测试
+│   ├── data/               # 支持数据和常数文件
 │   └── analysis/           # 数据分析脚本
 ├── examples/               # 示例代码和使用教程
 ├── CONTRIBUTING.md         # 贡献指南和编码规范
@@ -64,6 +70,25 @@
    ```
 
 ### 快速开始
+
+#### GB/T 14617 短波传播预测
+
+```matlab
+% 基本预测示例
+tx.lat = 39.9; tx.lon = 116.4;  % 北京
+rx.lat = 31.2; rx.lon = 121.5;  % 上海
+freq = 10.0;  % MHz
+dt.year = 2024; dt.month = 1; dt.day = 15; dt.hour = 4;
+solar.SSN = 80;
+
+results = gbt14617_shortwave(tx, rx, freq, dt, solar);
+fprintf('MUF: %.2f MHz, SNR: %.1f dB\n', ...
+    results.ionospheric.MUF, results.performance.SNR);
+```
+
+详细教程见 [GBT14617_QUICKSTART.md](GBT14617_QUICKSTART.md)
+
+#### 开发新功能
 
 1. 浏览 `examples/` 目录查看示例代码
 2. 阅读 `CONTRIBUTING.md` 了解编码规范
