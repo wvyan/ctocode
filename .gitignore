@@ -1,0 +1,62 @@
+# MATLAB 特定文件
+*.asv
+*.m~
+*.autosave
+
+# MATLAB 生成的文件
+*.mex*
+*.mat
+*.p
+*.slx.autosave
+*.slxc
+
+# Simulink 缓存文件
+slprj/
+*.slxc
+
+# 代码生成文件
+codegen/
+
+# MATLAB 工作区
+matlab_crash_dump.*
+
+# MATLAB 编译文件
+pcode/
+
+# 临时文件
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE 配置文件
+.vscode/
+.idea/
+*.sublime-*
+
+# 数据文件（根据需要调整）
+data/*.tif
+data/*.tiff
+data/*.hgt
+data/*.dem
+
+# 日志文件
+*.log
+
+# 输出目录
+output/
+results/
+figures/*.png
+figures/*.jpg
+figures/*.pdf
+
+# 文档临时文件
+*.aux
+*.bbl
+*.blg
+*.out
+*.toc
