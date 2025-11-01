@@ -1,55 +1,37 @@
 # 示例代码 / Example Code
 
-本目录包含示例代码和使用教程，帮助你快速上手项目。
+本目录包含电波传播模型项目的示例代码和使用教程，帮助你快速上手项目。
 
-This directory contains example code and tutorials to help you get started with the project quickly.
+This directory contains example code and tutorials for the radio wave propagation models project to help you get started quickly.
 
 ## 内容说明 / Contents
 
-### 函数示例 / Function Examples
+### 实际应用示例 / Practical Examples
 
-本目录将包含各种示例文件，演示如何：
+1. **example_usage.m** - 综合使用示例
+   - 单个模型计算
+   - 多模型对比
+   - 接收功率计算
+   - 频率影响分析
+   - Log-Distance模型应用
+   - 模型选择工具使用
 
-This directory will contain various example files demonstrating how to:
+### 编码模板 / Coding Templates
 
-- 编写符合规范的 MATLAB 函数
-- Write MATLAB functions following the coding standards
-- 实现参数验证和错误处理
-- Implement parameter validation and error handling
-- 添加完整的中文文档
-- Add complete Chinese documentation
-- 创建对应的测试文件
-- Create corresponding test files
+以下模板文件展示了项目的编码规范：
 
-### 使用教程 / Usage Tutorials
+The following template files demonstrate the project's coding standards:
 
-示例教程将涵盖：
-
-Example tutorials will cover:
-
-- 数据加载和预处理
-- Data loading and preprocessing
-- 算法实现和调用
-- Algorithm implementation and invocation
-- 结果可视化和保存
-- Result visualization and saving
-- 批处理和自动化分析
-- Batch processing and automated analysis
-
-## 示例模板文件 / Example Template Files
-
-以下是一些推荐创建的示例文件：
-
-Recommended example files to create:
-
-1. `example_function_template.m` - 标准函数模板
-2. `example_class_template.m` - 类定义模板
-3. `example_analysis_script.m` - 分析脚本模板
-4. `example_test_template.m` - 测试文件模板
-5. `example_data_processing.m` - 数据处理完整示例
-6. `example_visualization.m` - 可视化示例
+1. **example_function_template.m** - 标准函数模板
+   - Standard function template with complete Chinese documentation
+2. **example_analysis_script.m** - 分析脚本模板
+   - Analysis script template with proper structure
+3. **example_test_template.m** - 测试文件模板
+   - Test file template using MATLAB testing framework
 
 ## 运行示例 / Running Examples
+
+### 前置条件
 
 确保已将项目路径添加到 MATLAB 路径：
 
@@ -58,12 +40,35 @@ Ensure the project path is added to MATLAB path:
 ```matlab
 % 添加项目路径 / Add project path
 addpath(genpath('matlab'));
+savepath;
+```
 
+### 运行综合使用示例
+
+```matlab
 % 切换到示例目录 / Navigate to examples directory
 cd examples
 
-% 运行示例文件 / Run example file
-example_function_template
+% 运行综合示例（推荐从这里开始）/ Run comprehensive example (recommended starting point)
+example_usage
+
+% 该脚本将展示：
+% - 6个实际应用场景
+% - 多个可视化图表
+% - 详细的计算结果
+```
+
+### 运行编码模板示例
+
+```matlab
+% 查看函数模板
+edit example_function_template.m
+
+% 查看分析脚本模板
+edit example_analysis_script.m
+
+% 查看测试模板
+edit example_test_template.m
 ```
 
 ## 贡献示例 / Contributing Examples
